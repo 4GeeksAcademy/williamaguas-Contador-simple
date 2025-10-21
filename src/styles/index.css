@@ -1,11 +1,8 @@
-/* 
-
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
-
-*/
+.counter{
+    background-image: url(https://i.pinimg.com/736x/4c/a8/f7/4ca8f715d0f83e786abada25722da36e.jpg);
+    border-radius: 10px;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    margin: 30px;
+    padding: 30px;
+}
